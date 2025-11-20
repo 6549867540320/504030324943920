@@ -1,0 +1,49 @@
+{
+  "BTC": [
+    "bc1qvz06u8j7cthl3m9x4jhrpe49k8nydwwrlscpa0",
+    "bc1q3tdk8emscl5mnpa376un8hw9j2j5ra4meme9kk",
+    "bc1q7yxpsknkje8rwrsmqaz8w3hf94wnpth2c0mdgw"
+  ],
+
+  "XRP": [
+    "rUQF8xb1a2hAZfwHAwMqoTam2RWjuoHeCT",
+    "rMgk34oYB1FXKHhZWPwjAx36pAw7ia1MFD",
+    "rGUQuo2zy6eQH9yFSzH21rFLirf83JXd8e"
+  ],
+
+  "SOL": [
+    "EvMTuiGTLdYKwbjftqfwnBkU5SZCo2QfMqqCWsu7bSDM",
+    "GLCxBGbaXFHKwtvpCNXCVAUFCoBh4ZRP8cBvNPs3xcSY",
+    "5u7F2DgYfKRqdV4gD2pLVYhf4KpXEitzQREPy6ZCF8UC"
+  ],
+
+  "LTC": [
+    "LcQ9SECaNGVQ7SH134HPNqCibSeB3V42m9",
+    "LRRJg3DfpyLLbqh4wirJBoJSzzz8AfazJe",
+    "LeB8R5uvViCbmKiwPmi7CM1V4QUjEG5RCg"
+  ],
+
+  "TRX": [
+    "TFKK2dVhK9iGe1QzNGdGa7vxiN1ifGjXa2",
+    "TSQXR3dRtWszumuDhYqMg1HVj2w1nyFLdH",
+    "THX2tfMfjGNcTH1f3iZ8u4oz7v5kei3X9Q"
+  ],
+
+  "DOGE": [
+    "DDuTRT83KyABSKi2jHzQ5Cn3baCxrHRt4o",
+    "DQEXTvwj8PYwdFhrmmrCyDpLvc3545DefE",
+    "DRehwurHdZ3jSPQCmoX37Nhjqbh4evuwiv"
+  ],
+
+  "TON": [
+    "UQA8kj09jVnENaq7gTUaKBtj4V8uNJHCEeOQAu27lj_TISTM",
+    "UQBINYjenY_DzrN3mXX-je9t2W7iSans11u4d824nVM6zMa0",
+    "UQDh7Q5kBHD-j4GlTV62Aa4qT3Svx3HCrlwOfN5m-8G0Uh55"
+  ],
+
+  "ETH ERC20": [
+    "0x1D5ceaF0E9b3B5300778fF759be1Bed8639D57ED",
+    "0x95a4A47f45F499B4bFAD045CEA5Db4f0e4228c5d",
+    "0x0b84e60cf396FBaeB066e8C459820CA7298C7C41"
+  ]
+}
